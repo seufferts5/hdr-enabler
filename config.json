@@ -1,0 +1,6 @@
+{
+  "games": [
+    "bf1.exe"
+  ],
+  "restore_hdr_on_exit": true
+}

@@ -1,0 +1,65 @@
+2026-04-10 16:58:30,489 [INFO] ============================================================
+2026-04-10 16:58:30,489 [INFO] HDR Enabler starting
+2026-04-10 16:58:30,489 [INFO] ============================================================
+2026-04-10 16:58:30,489 [INFO] Watching: ['bf1.exe']
+2026-04-10 16:58:30,490 [INFO] Monitor started.
+2026-04-10 16:58:30,490 [WARNING] pystray/Pillow not found — tray icon unavailable. Install them with:  pip install pystray Pillow
+Running in console mode. Press Ctrl+C to quit.
+2026-04-10 16:58:31,096 [INFO] ============================================================
+2026-04-10 16:58:31,097 [INFO] HDR Enabler starting
+2026-04-10 16:58:31,097 [INFO] ============================================================
+2026-04-10 16:58:31,097 [INFO] Watching: ['bf1.exe']
+2026-04-10 16:58:31,097 [INFO] Monitor started.
+2026-04-10 16:58:31,098 [WARNING] pystray/Pillow not found — tray icon unavailable. Install them with:  pip install pystray Pillow
+Running in console mode. Press Ctrl+C to quit.
+2026-04-10 16:58:41,406 [INFO] Config saved. Watching: ['bf1.exe']
+2026-04-10 16:59:22,622 [INFO] Watched game detected: bf1.exe
+2026-04-10 16:59:22,622 [INFO] HDR is OFF — enabling...
+2026-04-10 16:59:22,762 [INFO] Watched game detected: bf1.exe
+2026-04-10 16:59:22,801 [INFO] HDR already ON — doing nothing.
+2026-04-10 16:59:22,818 [INFO]   Display 4357: HDR ON
+2026-04-10 16:59:22,818 [INFO] HDR enabled successfully.
+2026-04-10 17:00:11,274 [INFO] Game exited: bf1.exe
+2026-04-10 17:00:11,306 [INFO] Game exited: bf1.exe
+2026-04-10 17:00:11,306 [INFO] Restoring HDR to OFF.
+2026-04-10 17:00:11,664 [INFO]   Display 4357: HDR OFF
+2026-04-10 17:01:10,130 [INFO] ============================================================
+2026-04-10 17:01:10,130 [INFO] HDR Enabler starting
+2026-04-10 17:01:10,130 [INFO] ============================================================
+2026-04-10 17:01:10,135 [INFO] Watching: ['bf1.exe']
+2026-04-10 17:01:10,135 [INFO] Monitor started.
+2026-04-10 17:01:10,135 [INFO] Tray icon active. Right-click it to manage games or quit.
+2026-04-10 17:01:14,373 [INFO] ============================================================
+2026-04-10 17:01:14,374 [INFO] HDR Enabler starting
+2026-04-10 17:01:14,374 [INFO] ============================================================
+2026-04-10 17:01:14,374 [INFO] Watching: ['bf1.exe']
+2026-04-10 17:01:14,374 [INFO] Monitor started.
+2026-04-10 17:01:14,374 [INFO] Tray icon active. Right-click it to manage games or quit.
+2026-04-10 17:01:18,317 [INFO] Quit from tray.
+2026-04-10 17:01:18,317 [INFO] Monitor stopped.
+2026-04-10 17:01:18,325 [INFO] Shut down.
+2026-04-10 17:03:36,679 [INFO] Config saved. Watching: ['bf1.exe']
+2026-04-10 17:06:43,202 [INFO] ============================================================
+2026-04-10 17:06:43,202 [INFO] HDR Enabler starting
+2026-04-10 17:06:43,203 [INFO] ============================================================
+2026-04-10 17:06:43,203 [INFO] Watching: ['bf1.exe']
+2026-04-10 17:06:43,203 [INFO] Monitor started.
+2026-04-10 17:06:43,240 [INFO] Tray icon active. Right-click it to manage games or quit.
+2026-04-10 17:06:52,224 [INFO] Quit from tray.
+2026-04-10 17:06:52,224 [INFO] Monitor stopped.
+2026-04-10 17:06:52,231 [INFO] Shut down.
+2026-04-10 17:06:53,275 [INFO] Quit from tray.
+2026-04-10 17:06:53,275 [INFO] Monitor stopped.
+2026-04-10 17:06:53,281 [INFO] Shut down.
+2026-04-10 17:06:54,695 [INFO] ============================================================
+2026-04-10 17:06:54,695 [INFO] HDR Enabler starting
+2026-04-10 17:06:54,695 [INFO] ============================================================
+2026-04-10 17:06:54,695 [INFO] Watching: ['bf1.exe']
+2026-04-10 17:06:54,696 [INFO] Monitor started.
+2026-04-10 17:06:54,732 [INFO] Tray icon active. Right-click it to manage games or quit.
+2026-04-10 17:11:39,273 [INFO] ============================================================
+2026-04-10 17:11:39,273 [INFO] HDR Enabler starting
+2026-04-10 17:11:39,273 [INFO] ============================================================
+2026-04-10 17:11:39,274 [INFO] Watching: ['bf1.exe']
+2026-04-10 17:11:39,274 [INFO] Monitor started.
+2026-04-10 17:11:39,312 [INFO] Tray icon active.
